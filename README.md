@@ -1,0 +1,2 @@
+# Djekpot
+Krytka podarkov
